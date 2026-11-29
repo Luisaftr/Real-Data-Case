@@ -1,0 +1,61 @@
+﻿Variable,Origen,Tipo conceptual,Unidad de medida,Significado,Pregunta(s),Tipo de dato (pandas),Valores distintos
+ANIO,Original,Numérica discreta (fecha),Año,Año de referencia de la información (2025).,Contexto,int64,1
+MES_NOMBRE,Decodificada de MES,Categórica ordinal,Mes,Nombre del mes en que ocurrió el accidente.,Complementaria,str,12
+DIA,Original,Numérica discreta (fecha),Día del mes (1 a 31),Día del mes en que ocurrió el accidente.,Complementaria,int64,31
+DIA_SEMANA_NOMBRE,Decodificada de DIASEMANA,Categórica ordinal,Día de la semana,Día de la semana del accidente (lunes a domingo).,P3,str,7
+HORA,Original,Numérica discreta (hora),Hora (0 a 23),Hora en que ocurrió el accidente.,P3,int64,24
+MINUTOS,Original,Numérica discreta (hora),Minutos (0 a 59),Minutos de la hora del accidente.,Complementaria,int64,60
+FRANJA_HORARIA,Derivada de HORA,Categórica ordinal,Franja de 6 horas,"Madrugada (0-5 h), Mañana (6-11 h), Tarde (12-17 h) y Noche (18-23 h).",P3,str,4
+MUNICIPIO,Decodificada de MPIO,Categórica nominal,Nombre de municipio,Municipio de Yucatán donde ocurrió el accidente.,P2,str,53
+ZONA,Derivada de URBANA y SUBURBANA,Categórica nominal,Urbana / Suburbana,Zona donde ocurrió el accidente.,P1,str,2
+LUGAR_URBANO,Decodificada de URBANA,Categórica nominal,Categoría,En zona urbana: intersección o no intersección. En suburbana: No aplica.,P1,str,3
+LUGAR_SUBURBANO,Decodificada de SUBURBANA,Categórica nominal,Categoría,"En zona suburbana: camino rural, carretera estatal u otro camino. En urbana: No aplica.",P1,str,3
+TIPO_ACCIDENTE,Decodificada de TIPACCID,Categórica nominal,Categoría,"Tipo de accidente (colisión con vehículo, con motocicleta, volcadura, etc.).","P1, P4",str,10
+CAUSA_PROBABLE,Decodificada de CAUSAACCI,Categórica nominal,Categoría,"Causa probable o presunta: conductor, peatón o pasajero, falla del vehículo, mala condición del camino, otra.",Complementaria,str,5
+CAPA_RODAMIENTO,Decodificada de CAPAROD,Categórica nominal,Categoría,Pavimentada o no pavimentada.,Complementaria,str,2
+SEXO_CONDUCTOR,Decodificada de SEXO,Categórica nominal,Categoría,Sexo del conductor presunto responsable (incluye la categoría 'Se fugó').,Complementaria,str,3
+EDAD_CONDUCTOR,Derivada de EDAD (0 y 99 pasan a nulo),Numérica discreta,Años,Edad del conductor presunto responsable. Nulo cuando se fugó (0) o no se especificó (99).,Complementaria,float64,77
+ALIENTO_ALCOHOLICO,Decodificada de ALIENTO,Categórica nominal,Sí / No / Se ignora,Si el conductor presunto responsable tenía aliento alcohólico.,Complementaria,str,3
+USO_CINTURON,Decodificada de CINTURON,Categórica nominal,Sí / No / Se ignora,Si se usaba cinturón de seguridad.,Complementaria,str,3
+TOTAL_VEHICULOS,Derivada: suma de las 13 columnas de vehículos,Numérica discreta (conteo),Vehículos,Total de vehículos involucrados en el accidente.,Complementaria,int64,7
+INVOLUCRA_MOTO,Derivada: 1 si MOTOCICLET > 0,Binaria (0/1),Indicador,"1 si al menos una motocicleta participó en el accidente, sea cual sea su tipo.",P5,int64,2
+TOTAL_MUERTOS,Derivada: suma de las 5 columnas *MUERTO,Numérica discreta (conteo),Personas,Total de personas fallecidas en el accidente.,"P4, P5",int64,4
+TOTAL_HERIDOS,Derivada: suma de las 5 columnas *HERIDO,Numérica discreta (conteo),Personas,Total de personas heridas en el accidente.,"P4, P5",int64,7
+TIPO_SEVERIDAD,Derivada de TOTAL_MUERTOS y TOTAL_HERIDOS,Categórica ordinal,Categoría,Con fallecidos si hay muertos; con heridos si no hay muertos pero sí heridos; solo daños materiales en los demás.,P4,str,3
+CON_VICTIMAS,Derivada: 1 si muertos + heridos > 0,Binaria (0/1),Indicador,1 si el accidente tuvo al menos un herido o fallecido.,"P4, P5",int64,2
+EDO,Original,Código categórico,Clave de entidad,Clave de la entidad federativa (31 = Yucatán).,Contexto,int64,1
+MES,Original,Numérica discreta (fecha),Mes (1 a 12),Mes de referencia de la información.,Complementaria,int64,12
+MPIO,Original,Código categórico,Clave de municipio,Clave del municipio (se interpreta con el diccionario).,P2,int64,53
+DIASEMANA,Original,Código categórico,Clave (1 = lunes a 7 = domingo),Día de la semana; 0 = certificado cero y 8 = no especificado.,P3,int64,7
+URBANA,Original,Código categórico,Clave,0 = zona suburbana; 1 = intersección; 2 = no intersección.,P1,int64,3
+SUBURBANA,Original,Código categórico,Clave,0 = zona urbana; 1 = camino rural; 2 = carretera estatal; 3 = otro camino.,P1,int64,3
+TIPACCID,Original,Código categórico,Clave (0 a 12),Tipo de accidente según el catálogo de INEGI.,"P1, P4",int64,10
+AUTOMOVIL,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Automóvil' involucrados.,Complementaria,int64,6
+CAMPASAJ,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Camioneta para pasajeros' involucrados.,Complementaria,int64,4
+MICROBUS,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Microbús' involucrados.,Complementaria,int64,2
+PASCAMION,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Camión urbano de pasajeros' involucrados.,Complementaria,int64,3
+OMNIBUS,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Ómnibus' involucrados.,Complementaria,int64,2
+TRANVIA,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Trolebús o tranvía' involucrados.,Complementaria,int64,1
+CAMIONETA,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Camioneta de carga' involucrados.,Complementaria,int64,4
+CAMION,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Camión de carga' involucrados.,Complementaria,int64,3
+TRACTOR,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Tractor con o sin remolque' involucrados.,Complementaria,int64,3
+FERROCARRI,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Ferrocarril' involucrados.,Complementaria,int64,2
+MOTOCICLET,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Motocicleta' involucrados.,P5,int64,4
+BICICLETA,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Bicicleta' involucrados.,Complementaria,int64,2
+OTROVEHIC,Original,Numérica discreta (conteo),Vehículos,Número de vehículos tipo 'Otro vehículo' involucrados.,Complementaria,int64,2
+CAUSAACCI,Original,Código categórico,Clave (1 a 5),Causa probable o presunta del accidente.,Complementaria,int64,5
+CAPAROD,Original,Código categórico,Clave (1 a 2),Capa de rodamiento: 1 = pavimentada; 2 = no pavimentada.,Complementaria,int64,2
+SEXO,Original,Código categórico,Clave (1 a 3),Sexo del conductor presunto responsable: 1 = se fugó; 2 = hombre; 3 = mujer.,Complementaria,int64,3
+ALIENTO,Original,Código categórico,Clave (4 a 6),Aliento alcohólico: 4 = sí; 5 = no; 6 = se ignora.,Complementaria,int64,3
+CINTURON,Original,Código categórico,Clave (7 a 9),Uso de cinturón: 7 = sí; 8 = no; 9 = se ignora.,Complementaria,int64,3
+EDAD,Original,Numérica discreta,Años,Edad del conductor presunto responsable; 0 = se ignora porque se fugó; 99 = no especificado.,Complementaria,int64,79
+CONDMUERTO,Original,Numérica discreta (conteo),Personas,Número de víctimas: conductor muerto.,"P4, P5",int64,3
+CONDHERIDO,Original,Numérica discreta (conteo),Personas,Número de víctimas: conductor herido.,"P4, P5",int64,4
+PASAMUERTO,Original,Numérica discreta (conteo),Personas,Número de víctimas: pasajero muerto.,"P4, P5",int64,4
+PASAHERIDO,Original,Numérica discreta (conteo),Personas,Número de víctimas: pasajero herido.,"P4, P5",int64,7
+PEATMUERTO,Original,Numérica discreta (conteo),Personas,Número de víctimas: peatón muerto.,"P4, P5",int64,2
+PEATHERIDO,Original,Numérica discreta (conteo),Personas,Número de víctimas: peatón herido.,"P4, P5",int64,5
+CICLMUERTO,Original,Numérica discreta (conteo),Personas,Número de víctimas: ciclista muerto.,"P4, P5",int64,2
+CICLHERIDO,Original,Numérica discreta (conteo),Personas,Número de víctimas: ciclista herido.,"P4, P5",int64,3
+OTROMUERTO,Original,Numérica discreta (conteo),Personas,Número de víctimas: otro muerto.,"P4, P5",int64,1
+OTROHERIDO,Original,Numérica discreta (conteo),Personas,Número de víctimas: otro herido.,"P4, P5",int64,1
