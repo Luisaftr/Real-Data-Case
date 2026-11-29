@@ -1,0 +1,150 @@
+variable,clave,significado
+MPIO (Yucatán),1,Abalá
+MPIO (Yucatán),2,Acanceh
+MPIO (Yucatán),3,Akil
+MPIO (Yucatán),4,Baca
+MPIO (Yucatán),5,Bokobá
+MPIO (Yucatán),6,Buctzotz
+MPIO (Yucatán),7,Cacalchén
+MPIO (Yucatán),8,Calotmul
+MPIO (Yucatán),9,Cansahcab
+MPIO (Yucatán),10,Cantamayec
+MPIO (Yucatán),11,Celestún
+MPIO (Yucatán),12,Cenotillo
+MPIO (Yucatán),13,Conkal
+MPIO (Yucatán),14,Cuncunul
+MPIO (Yucatán),15,Cuzamá
+MPIO (Yucatán),16,Chacsinkín
+MPIO (Yucatán),17,Chankom
+MPIO (Yucatán),18,Chapab
+MPIO (Yucatán),19,Chemax
+MPIO (Yucatán),20,Chicxulub Pueblo
+MPIO (Yucatán),21,Chichimilá
+MPIO (Yucatán),22,Chikindzonot
+MPIO (Yucatán),23,Chocholá
+MPIO (Yucatán),24,Chumayel
+MPIO (Yucatán),25,Dzán
+MPIO (Yucatán),26,Dzemul
+MPIO (Yucatán),27,Dzidzantún
+MPIO (Yucatán),28,Dzilam de Bravo
+MPIO (Yucatán),29,Dzilam González
+MPIO (Yucatán),30,Dzitás
+MPIO (Yucatán),31,Dzoncauich
+MPIO (Yucatán),32,Espita
+MPIO (Yucatán),33,Halachó
+MPIO (Yucatán),34,Hocabá
+MPIO (Yucatán),35,Hoctún
+MPIO (Yucatán),36,Homún
+MPIO (Yucatán),37,Huhí
+MPIO (Yucatán),38,Hunucmá
+MPIO (Yucatán),39,Ixil
+MPIO (Yucatán),40,Izamal
+MPIO (Yucatán),41,Kanasín
+MPIO (Yucatán),42,Kantunil
+MPIO (Yucatán),43,Kaua
+MPIO (Yucatán),44,Kinchil
+MPIO (Yucatán),45,Kopomá
+MPIO (Yucatán),46,Mama
+MPIO (Yucatán),47,Maní
+MPIO (Yucatán),48,Maxcanú
+MPIO (Yucatán),49,Mayapán
+MPIO (Yucatán),50,Mérida
+MPIO (Yucatán),51,Mocochá
+MPIO (Yucatán),52,Motul
+MPIO (Yucatán),53,Muna
+MPIO (Yucatán),54,Muxupip
+MPIO (Yucatán),55,Opichén
+MPIO (Yucatán),56,Oxkutzcab
+MPIO (Yucatán),57,Panabá
+MPIO (Yucatán),58,Peto
+MPIO (Yucatán),59,Progreso
+MPIO (Yucatán),60,Quintana Roo
+MPIO (Yucatán),61,Río Lagartos
+MPIO (Yucatán),62,Sacalum
+MPIO (Yucatán),63,Samahil
+MPIO (Yucatán),64,Sanahcat
+MPIO (Yucatán),65,San Felipe
+MPIO (Yucatán),66,Santa Elena
+MPIO (Yucatán),67,Seyé
+MPIO (Yucatán),68,Sinanché
+MPIO (Yucatán),69,Sotuta
+MPIO (Yucatán),70,Sucilá
+MPIO (Yucatán),71,Sudzal
+MPIO (Yucatán),72,Suma
+MPIO (Yucatán),73,Tahdziú
+MPIO (Yucatán),74,Tahmek
+MPIO (Yucatán),75,Teabo
+MPIO (Yucatán),76,Tecoh
+MPIO (Yucatán),77,Tekal de Venegas
+MPIO (Yucatán),78,Tekantó
+MPIO (Yucatán),79,Tekax
+MPIO (Yucatán),80,Tekit
+MPIO (Yucatán),81,Tekom
+MPIO (Yucatán),82,Telchac Pueblo
+MPIO (Yucatán),83,Telchac Puerto
+MPIO (Yucatán),84,Temax
+MPIO (Yucatán),85,Temozón
+MPIO (Yucatán),86,Tepakán
+MPIO (Yucatán),87,Tetiz
+MPIO (Yucatán),88,Teya
+MPIO (Yucatán),89,Ticul
+MPIO (Yucatán),90,Timucuy
+MPIO (Yucatán),91,Tinum
+MPIO (Yucatán),92,Tixcacalcupul
+MPIO (Yucatán),93,Tixkokob
+MPIO (Yucatán),94,Tixmehuac
+MPIO (Yucatán),95,Tixpéhual
+MPIO (Yucatán),96,Tizimín
+MPIO (Yucatán),97,Tunkás
+MPIO (Yucatán),98,Tzucacab
+MPIO (Yucatán),99,Uayma
+MPIO (Yucatán),100,Ucú
+MPIO (Yucatán),101,Umán
+MPIO (Yucatán),102,Valladolid
+MPIO (Yucatán),103,Xocchel
+MPIO (Yucatán),104,Yaxcabá
+MPIO (Yucatán),105,Yaxkukul
+MPIO (Yucatán),106,Yobaín
+TIPACCID,1,Colisión con vehículo automotor
+TIPACCID,2,Colisión con peatón (atropellamiento)
+TIPACCID,3,Colisión con animal
+TIPACCID,4,Colisión con objeto fijo
+TIPACCID,5,Volcadura
+TIPACCID,6,Caída de pasajero
+TIPACCID,7,Salida del camino
+TIPACCID,8,Incendio
+TIPACCID,9,Colisión con ferrocarril
+TIPACCID,10,Colisión con motocicleta
+TIPACCID,11,Colisión con ciclista
+TIPACCID,12,Otro
+DIASEMANA,1,Lunes
+DIASEMANA,2,Martes
+DIASEMANA,3,Miércoles
+DIASEMANA,4,Jueves
+DIASEMANA,5,Viernes
+DIASEMANA,6,Sábado
+DIASEMANA,7,Domingo
+DIASEMANA,8,No especificado
+URBANA,0,No aplica (zona suburbana)
+URBANA,1,Intersección
+URBANA,2,No intersección
+SUBURBANA,0,No aplica (zona urbana)
+SUBURBANA,1,Camino rural
+SUBURBANA,2,Carretera estatal
+SUBURBANA,3,Otro camino
+CAUSAACCI,1,Conductor
+CAUSAACCI,2,Peatón o pasajero
+CAUSAACCI,3,Falla del vehículo
+CAUSAACCI,4,Mala condición del camino
+CAUSAACCI,5,Otra
+CAPAROD,1,Pavimentada
+CAPAROD,2,No pavimentada
+SEXO,1,Se fugó
+SEXO,2,Hombre
+SEXO,3,Mujer
+ALIENTO,4,Sí
+ALIENTO,5,No
+ALIENTO,6,Se ignora
+CINTURON,7,Sí
+CINTURON,8,No
+CINTURON,9,Se ignora
