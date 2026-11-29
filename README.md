@@ -1,10 +1,10 @@
 # Caso 4. Accidentes de tránsito en Yucatán (ATUS 2025)
 
-**Universidad Politécnica de Yucatán (UPY) · TSU en Ciencia de Datos e Inteligencia Artificial**
-**Materia:** Limpieza, Visualización y Análisis de Datos · **Evaluación Unidad II** (septiembre–diciembre 2026)
-**Equipo:** _[escribir integrantes]_
+**Universidad Politécnica de Yucatán (UPY)  TSU en Ciencia de Datos**
+**Materia:** Data Processing **Docente:** Juan Hoy Benitez · **Evaluación Unidad II** (septiembre–diciembre 2026)
+**Equipo:** _[Camila Borrego, Ivanna Nuñez, Karin Molina, Mareli Koh, Luisa Trochez, Jesse Velázquez]_
 
-Análisis en Python de los accidentes de tránsito terrestre registrados en zonas urbanas y suburbanas de Yucatán durante 2025, a partir de los microdatos de INEGI (ATUS). Responde las seis preguntas del Caso 4 y documenta la recolección, descripción, calidad y manipulación de los datos.
+Análisis en Python de los accidentes de tránsito terrestre registrados en zonas urbanas y suburbanas de Yucatán durante 2025, a partir de los microdatos de INEGI (ATUS). Estos datos responden las seis preguntas del Caso 4 y documenta la recolección, descripción, calidad y manipulación de los datos.
 
 ## Fuente de los datos
 | Elemento | Detalle |
@@ -59,7 +59,5 @@ Ejecutar los notebooks en orden (01 a 05), o solo `Caso4_ATUS_2025_notebook_comp
 | Manipulación para responder preguntas (20%) | `03_preguntas_1_a_3`, `04_preguntas_4_a_6` y `05_indicadores_hallazgos_recomendacion` |
 | Presentación general (10%) y pregunta individual (10%) | Pendiente: presentación de resultados |
 
-## Pendientes del equipo
-- Escribir los nombres de los integrantes en el encabezado de los notebooks y de este README.
-- Preparar la presentación (10 minutos) y las preguntas (5 minutos).
+
 - Opcional: llenar `data/externos/poblacion_municipios_yucatan_PLANTILLA.csv` con la población del Censo 2020 y guardarlo como `poblacion_municipios_yucatan.csv` para calcular tasas por 10,000 habitantes (pregunta 6).
